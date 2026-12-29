@@ -178,7 +178,8 @@ Enterpriseは1つの契約を複数のアカウントで使えるので、請求
 | TLSやWAFなどの共通設定 | 実施 | 確認 |
 | DNSレコードやキャッシュなど、サービス固有の設定 | レビュー | 実施 |
 | R2に置くデータ、Workersのコード | 相談を受ける | 実施 |
-| 契約と支払い | 支援 | 実施 |
+| プランの申し込み | 実施 | 申請 |
+| 支払い方法の登録 | 支援 | 実施 |
 
 サービス固有の設定は、本番では利用する側がTerraformのPRを出して、SREがレビューする想定です。アカウント全体の管理者はSREだけにして、利用する側には[ドメインや機能を絞った権限](https://developers.cloudflare.com/fundamentals/manage-members/scope/)を渡します。CIなどでは個人に紐づかない[アカウントAPIトークン](https://developers.cloudflare.com/fundamentals/api/get-started/account-owned-tokens/)を使います。
 
