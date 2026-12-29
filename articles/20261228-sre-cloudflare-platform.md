@@ -3,7 +3,7 @@ title: "CloudflareをAWSと同じように会社の基盤として管理する�
 emoji: "☁️"
 type: "tech"
 topics: ["cloudflare", "aws", "sre", "platformengineering"]
-published: false
+published: true
 publication_name: "genda_jp"
 ---
 
@@ -89,9 +89,7 @@ SCPにあたる仕組みは見つかりませんでした。Cloudflareは基本�
 
 1人のユーザーが複数のアカウントに参加すればEnterpriseでなくても管理はできます。SREのメンバーを各アカウントに招待しておけば、1つのログインで切り替えられます。
 
-Organizationsを使う場合は、Enterpriseが必要です。
-
-ちなみに、既にこの記事で書いていますが、Cloudflareは[2026年10月のブログ](https://blog.cloudflare.com/enterprise-for-all-update/)で、Organizationsを2027年の早い時期に無料のアカウントにも広げる予定だと書いています。Enterpriseが必要という話は、わりとすぐ変わるかもしれません。
+Organizationsを使う場合はEnterpriseが必要ですが、先ほど書いたようにCloudflareは[2026年10月のブログ](https://blog.cloudflare.com/enterprise-for-all-update/)で、Organizationsを2027年の早い時期に無料のアカウントにも広げる予定だと書いています。Enterpriseが必要という話は、わりとすぐ変わるかもしれません。
 
 ## Organizationsがあると何がうれしい？
 
@@ -120,7 +118,7 @@ WAFで使える範囲、DNSをRoute 53などに置いたまま使えるかどう
 
 Freeで使えるマネージドルールは最低限なので、一般に公開する本番はPro以上、止まると影響が大きいものはSLAのあるBusiness以上が候補になりそうです。
 
-DNSをどこに置くかでも、必要なプランが変わります。Route 53に置いたままCloudflareのCDNやWAFを使うにはBusiness以上が必要です。DNSを移せるなら月20ドルのProで済みますが、移せないと月200ドルかかります。ただ、Route 53に置いたままBusinessで使えるのは`www.example.com`のようなサブドメインで、[`example.com`そのものは通せません](https://developers.cloudflare.com/dns/zone-setups/partial-setup/)。
+DNSをどこに置くかでも、必要なプランが変わります。Route 53に置いたままCloudflareのCDNやWAFを使うにはBusiness以上が必要です。DNSを移せるなら月20ドルのProで済みますが、移せないと月200ドルかかります。
 
 ## 会社ごとに請求を分けられる？
 
